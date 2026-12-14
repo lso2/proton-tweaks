@@ -111,17 +111,21 @@ View the walkthrough video on YouTube:
 
 ### Step 1: Download Extension
 
-Install the [Extension](https://chromewebstore.google.com/detail/proton-tweaks/dpfgmnjpghkacpfconkkpapnmolmlpfn) from the Chrome Web Store.
+**A. Chrome Extension:**
+[![Chrome Web Store](https://img.shields.io/badge/Chrome-Web_Store-2b79d9?style=for-the-badge&logo=chromewebstore&logoColor=white)](https://chromewebstore.google.com/detail/proton-tweaks/dpfgmnjpghkacpfconkkpapnmolmlpfn)
 
-[![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-2b79d9?style=for-the-badge&logo=chromewebstore&logoColor=white)](https://chromewebstore.google.com/detail/proton-tweaks/dpfgmnjpghkacpfconkkpapnmolmlpfn)
 
-Manual Install:
+**B. Firefox Addon:**
+[![Firefox AddOns](https://img.shields.io/badge/Firefox-Add_Ons-9e3169?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/proton-tweaks/)  
+
+
+**C. Manual Install:**
 
 ```bash
 git clone https://github.com/lso2/protontweaks.git
 ```
 
-Or download and extract the ZIP file.
+Or download and extract the ZIP file. 
 
 ### Step 2: Load in Chrome
 
