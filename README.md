@@ -112,10 +112,12 @@ View the walkthrough video on YouTube:
 ### Step 1: Download Extension
 
 **A. Chrome Extension:**
+
 [![Chrome Web Store](https://img.shields.io/badge/Chrome-Web_Store-2b79d9?style=for-the-badge&logo=chromewebstore&logoColor=white)](https://chromewebstore.google.com/detail/proton-tweaks/dpfgmnjpghkacpfconkkpapnmolmlpfn)
 
 
 **B. Firefox Addon:**
+
 [![Firefox AddOns](https://img.shields.io/badge/Firefox-Add_Ons-9e3169?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/proton-tweaks/)  
 
 
